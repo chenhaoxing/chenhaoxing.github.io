@@ -196,6 +196,7 @@ a:hover { color: var(--accent); }
 .pub-info { flex: 1; }
 .pub-title { font-weight: 600; font-size: 1em; color: var(--text); margin-bottom: 6px; line-height: 1.45; }
 .pub-authors { font-size: 0.88em; color: var(--text-secondary); margin-bottom: 4px; }
+.pub-role { color: var(--gold); font-weight: 500; white-space: nowrap; }
 .pub-venue {
   font-size: 0.88em; color: var(--text-muted); font-style: italic;
   margin-bottom: 10px;
